@@ -60,7 +60,7 @@
   "homepage": "https://meme-driven.dev/",
   "dependencies": {
     "@iconify-json/mdi": "1.2.3",
-    "@octokit/openapi-types": "29.0.1",
+    "@octokit/openapi-types": "30.0.0",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.14",
     "astro-icon": "1.2.0",
