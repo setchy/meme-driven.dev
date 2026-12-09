@@ -65,7 +65,7 @@
     "astro": "7.4.13",
     "astro-icon": "1.2.0",
     "date-fns": "4.4.0",
-    "octokit": "5.0.5",
+    "octokit": "5.0.7",
     "sharp": "0.35.6",
     "tailwind-merge": "3.7.1",
     "tailwindcss": "4.3.5",
